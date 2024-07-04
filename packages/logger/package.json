@@ -8,7 +8,7 @@
   },
   "description": "Core package for all of our API packages.",
   "contributors": [
-    "Bruno Zorić <bruno@webiny.com>"
+    "Bruno Zori\u0107 <bruno@webiny.com>"
   ],
   "license": "MIT",
   "dependencies": {
@@ -31,7 +31,7 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "yarn webiny run build",
+    "build": "node init && yarn webiny run build",
     "watch": "yarn webiny run watch"
   },
   "gitHead": "8476da73b653c89cc1474d968baf55c1b0ae0e5f"

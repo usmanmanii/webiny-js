@@ -608,28 +608,3 @@ module.exports = function (webpackEnv, { paths, options }) {
                 }
             }
         ];
-
-        if (preProcessor) {
-            loaders.push(
-                {
-                    loader: require.resolve("resolve-url-loader"),
-                    options: {
-                        sourceMap: isEnvProduction && shouldUseSourceMap
-                    }
-                },
-                preProcessor
-            );
-        }
-        return loaders.filter(Boolean);
-    }
-
-    function getUrlLoader() {
-        return {
-            loader: require.resolve("url-loader"),
-            options: {
-                limit: imageInlineSizeLimit,
-                name: `${STATIC_FOLDER}/media/[name].[hash:8].[ext]`
-            }
-        };
-    }
-};

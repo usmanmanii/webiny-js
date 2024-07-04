@@ -8,7 +8,7 @@
   },
   "description": "Websockets API",
   "contributors": [
-    "Bruno Zorić <bruno@webiny.com>"
+    "Bruno Zori\u0107 <bruno@webiny.com>"
   ],
   "license": "MIT",
   "dependencies": {
@@ -50,7 +50,7 @@
     "directory": "dist"
   },
   "scripts": {
-    "build": "yarn webiny run build",
+    "build": "node init && yarn webiny run build",
     "watch": "yarn webiny run watch"
   }
 }

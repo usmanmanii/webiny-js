@@ -2,7 +2,7 @@
   "name": "website-prerendering-service-flush",
   "version": "0.1.0",
   "scripts": {
-    "build": "yarn webiny run build",
+    "build": "node init && yarn webiny run build",
     "watch": "yarn webiny run watch"
   },
   "dependencies": {

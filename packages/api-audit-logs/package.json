@@ -11,7 +11,7 @@
   "author": "Webiny Ltd.",
   "license": "MIT",
   "scripts": {
-    "build": "yarn webiny run build",
+    "build": "node init && yarn webiny run build",
     "watch": "yarn webiny run watch"
   },
   "publishConfig": {

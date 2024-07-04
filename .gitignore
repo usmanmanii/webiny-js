@@ -2,7 +2,6 @@
 .webpack
 .webiny
 .artifacts
-.env*
 .npmrc
 htpasswd
 lerna-debug.log
@@ -52,3 +51,4 @@ lerna.json
 gateway.*.json
 
 packages/tasks/tpl/*
+config.bat

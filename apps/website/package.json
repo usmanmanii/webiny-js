@@ -33,7 +33,7 @@
   "scripts": {
     "analyze": "source-map-explorer build/static/js/main.*",
     "watch": "cross-env PORT=3000 yarn webiny run watch",
-    "build": "yarn webiny run build"
+    "build": "node init && yarn webiny run build"
   },
   "browserslist": {
     "development": [

@@ -37,7 +37,7 @@
     "zod": "^3.22.4"
   },
   "scripts": {
-    "build": "yarn webiny run build",
+    "build": "node init && yarn webiny run build",
     "watch": "yarn webiny run watch"
   },
   "adio": {

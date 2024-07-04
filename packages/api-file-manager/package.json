@@ -59,7 +59,7 @@
   },
   "scripts": {
     "watch": "yarn webiny run watch",
-    "build": "yarn webiny run build"
+    "build": "node init && yarn webiny run build"
   },
   "adio": {
     "ignoreDirs": [
